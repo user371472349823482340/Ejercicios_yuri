@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscripción al torneo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Inscripción al Torneo</h1>
+    <p>Rellena el formulario para apuntarte</p>
+  </header>
+
+  <main>
+    <form action="#" method="post">
+
+      <fieldset>
+        <legend>Datos personales</legend>
+
+        <label for="nombre">Nombre completo:<span class="obligatorio">*</span></label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Correo electrónico:<span class="obligatorio">*</span></label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="edad">Edad (mínimo 16):</label>
+        <input type="number" id="edad" name="edad" min="16" max="120">
+
+        <label for="fecha">Fecha de nacimiento:</label>
+        <input type="date" id="fecha" name="fecha" max="2010-11-18">
+      </fieldset>
+
+      <fieldset>
+        <legend>Tu cuenta</legend>
+
+        <label for="nickname">Nombre del jugador (nickname):<span class="obligatorio">*</span></label>
+        <input type="text" id="nickname" name="nickname" minlength="3" maxlength="15" required>
+
+        <label for="password">Contraseña de la cuenta:<span class="obligatorio">*</span></label>
+        <input type="password" id="password" name="password" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Datos del torneo</legend>
+
+        <label for="juego">Videojuego del torneo:</label>
+        <select id="juego" name="juego">
+          <option value="">-- Elige un videojuego --</option>
+          <option value="call of duty">COD</option>
+          <option value="roblox">Roblox</option>
+          <option value="fifa">Fifa</option>
+          <option value="gta">GTA 6</option>
+          <option value="minecraft">Minecraft</option>
+        </select>
+
+        <p class="titulo-grupo">Plataforma:</p>
+        <div class="opciones">
+          <input type="radio" id="pc" name="plataforma" value="pc">
+          <label for="pc">PC</label>
+
+          <input type="radio" id="ps" name="plataforma" value="playstation">
+          <label for="ps">PlayStation</label>
+
+          <input type="radio" id="xbox" name="plataforma" value="xbox">
+          <label for="xbox">Xbox</label>
+        </div>
+
+        <p class="titulo-grupo">Disponibilidad horaria:</p>
+        <div class="opciones">
+          <input type="checkbox" id="manana" name="disponibilidad" value="manana">
+          <label for="manana">Mañana</label>
+
+          <input type="checkbox" id="tarde" name="disponibilidad" value="tarde">
+          <label for="tarde">Tarde</label>
+
+          <input type="checkbox" id="noche" name="disponibilidad" value="noche">
+          <label for="noche">Noche</label>
+        </div>
+      </fieldset>
+
+      <label for="comentarios">Comentarios adicionales:</label>
+      <textarea id="comentarios" name="comentarios" rows="5"></textarea>
+
+      <div class="normas">
+        <input type="checkbox" id="normas" name="normas" required>
+        <label for="normas">Acepto las <a href="normas.html" target="_blank">normas del torneo</a><span class="obligatorio">*</span></label>
+      </div>
+
+      <div class="botones">
+        <button type="submit">Inscribirme</button>
+        <button type="reset">Limpiar formulario</button>
+      </div>
+
+    </form>
+  </main>
+
+</body>
+</html>
+
